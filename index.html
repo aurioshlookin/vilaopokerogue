@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia PokéRogue: Modo Classic</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom scrollbar for a better dark theme experience */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1f2937; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #4b5563; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #6b7280; 
+        }
+        .smooth-scroll {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200 font-sans antialiased smooth-scroll selection:bg-indigo-500 selection:text-white">
+
+    <!-- Navbar -->
+    <nav class="bg-gray-800 border-b border-gray-700 sticky top-0 z-50 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center gap-3">
+                    <svg class="w-8 h-8 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg>
+                    <span class="font-bold text-xl tracking-tight text-white">PokéRogue Guide</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#estrategia" class="hover:bg-gray-700 text-white px-3 py-2 rounded-md text-sm font-medium transition-colors">Estratégia Geral</a>
+                        <a href="#builds" class="hover:bg-gray-700 text-gray-300 px-3 py-2 rounded-md text-sm font-medium transition-colors">Builds e Funções</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="py-16 bg-gradient-to-b from-gray-800 to-gray-900 text-center border-b border-gray-800">
+        <div class="max-w-3xl mx-auto px-4">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-white mb-4 tracking-tight">Estratégia Definitiva: <span class="text-indigo-400">Modo Classic</span></h1>
+            <p class="text-lg text-gray-400">Um guia formal e objetivo para estruturar a sua equipe e vencer o modo Classic (Ondas 1 a 200) com consistência.</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+
+        <!-- Section: Estratégia Geral -->
+        <section id="estrategia" class="mb-20 scroll-mt-20">
+            <div class="flex items-center gap-3 mb-8 border-b border-gray-700 pb-4">
+                <h2 class="text-3xl font-bold text-white">Lógica de Jogo e Estratégia</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Card 1 -->
+                <div class="bg-gray-800 rounded-xl p-6 border border-gray-700 shadow-sm hover:border-indigo-500 transition-colors">
+                    <div class="flex items-center gap-3 mb-4 text-indigo-400">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        <h3 class="text-xl font-bold text-white">A Escolha do Starter</h3>
+                    </div>
+                    <ul class="space-y-2 text-gray-300 text-sm list-disc pl-5">
+                        <li>Priorize Pokémon com <strong>Custo-Benefício</strong> alto ou que possuam <strong>Egg Moves</strong>.</li>
+                        <li>Lendários (Zacian, Rayquaza) facilitam a rota.</li>
+                        <li>Na ausência de lendários, busque habilidades como <strong>Technician</strong> ou evoluções precoces.</li>
+                        <li>Garanta cobertura de tipos para não ser travado no início.</li>
+                    </ul>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-gray-800 rounded-xl p-6 border border-gray-700 shadow-sm hover:border-indigo-500 transition-colors">
+                    <div class="flex items-center gap-3 mb-4 text-rose-400">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <h3 class="text-xl font-bold text-white">Preparação para a Rival</h3>
+                    </div>
+                    <ul class="space-y-2 text-gray-300 text-sm list-disc pl-5">
+                        <li>Ondas fixas: <strong>8, 25, 55, 95, 145 e 195</strong>.</li>
+                        <li>Ela possui um Rayquaza que mega evolui na onda 195.</li>
+                        <li>Tenha sempre um tipo <strong>Fada</strong> ou <strong>Gelo</strong> para anular o dragão.</li>
+                        <li>Tipos <strong>Aço</strong> são essenciais para absorver os golpes voadores/dragão dela.</li>
+                    </ul>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-gray-800 rounded-xl p-6 border border-gray-700 shadow-sm hover:border-indigo-500 transition-colors">
+                    <div class="flex items-center gap-3 mb-4 text-emerald-400">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"></path></svg>
+                        <h3 class="text-xl font-bold text-white">Equilíbrio da Equipe</h3>
+                    </div>
+                    <ul class="space-y-2 text-gray-300 text-sm list-disc pl-5">
+                        <li><strong>1 Main Sweeper:</strong> Foco em dano bruto.</li>
+                        <li><strong>1 Steel Type:</strong> Pivô defensivo vital.</li>
+                        <li><strong>1 Fairy Type:</strong> Imunidade essencial.</li>
+                        <li><strong>2 Suportes/Utility:</strong> Controle e dano residual.</li>
+                        <li><strong>1 Pickup User:</strong> Economia passiva de itens.</li>
+                    </ul>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-gray-800 rounded-xl p-6 border border-gray-700 shadow-sm hover:border-indigo-500 transition-colors">
+                    <div class="flex items-center gap-3 mb-4 text-amber-400">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"></path></svg>
+                        <h3 class="text-xl font-bold text-white">Gestão de Itens</h3>
+                    </div>
+                    <ul class="space-y-2 text-gray-300 text-sm list-disc pl-5">
+                        <li><strong>X Items</strong> duram 5 ondas. Compre-os antes de lutas críticas (Rival/Elite 4).</li>
+                        <li>Foque as <strong>Vitamins</strong> exclusivamente no seu Main Sweeper.</li>
+                        <li>Priorize o item <strong>Map</strong> para direcionar suas capturas aos biomas vantajosos.</li>
+                    </ul>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="bg-gray-800 rounded-xl p-6 border border-gray-700 shadow-sm hover:border-indigo-500 transition-colors">
+                    <div class="flex items-center gap-3 mb-4 text-purple-400">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                        <h3 class="text-xl font-bold text-white">Estratégia Anti-Eternatus</h3>
+                    </div>
+                    <ul class="space-y-2 text-gray-300 text-sm list-disc pl-5">
+                        <li>Ocorre na onda 200, possui duas fases e se cura.</li>
+                        <li>Utilize <strong>Dano Residual</strong> (Salt Cure, Leech Seed, Curse).</li>
+                        <li>Aplique <strong>Redução de Stats</strong> (Snarl, Mud-Slap).</li>
+                        <li>A habilidade <strong>Unnerve</strong> impede que ele coma Berries de cura.</li>
+                    </ul>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="bg-gray-800 rounded-xl p-6 border border-gray-700 shadow-sm hover:border-indigo-500 transition-colors">
+                    <div class="flex items-center gap-3 mb-4 text-cyan-400">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
+                        <h3 class="text-xl font-bold text-white">Save Reloading</h3>
+                    </div>
+                    <ul class="space-y-2 text-gray-300 text-sm list-disc pl-5">
+                        <li>Ao pressionar F5 (ou atualizar a página), a luta recomeça.</li>
+                        <li>Útil para corrigir erros críticos de turno.</li>
+                        <li>Permite estudar o padrão de trocas da Inteligência Artificial.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Builds e Funções -->
+        <section id="builds" class="scroll-mt-20">
+            <div class="flex items-center gap-3 mb-8 border-b border-gray-700 pb-4">
+                <h2 class="text-3xl font-bold text-white">Recomendações por Função (Slots)</h2>
+            </div>
+
+            <div class="flex flex-col lg:flex-row gap-8">
+                <!-- Sidebar Tabs -->
+                <div class="lg:w-1/4 flex flex-col gap-2">
+                    <button onclick="openTab('sweeper')" id="btn-sweeper" class="tab-btn text-left px-5 py-3 rounded-lg font-semibold transition-all duration-200 bg-indigo-600 text-white shadow-md">1. Main Sweeper</button>
+                    <button onclick="openTab('steel')" id="btn-steel" class="tab-btn text-left px-5 py-3 rounded-lg font-semibold transition-all duration-200 bg-gray-800 text-gray-400 hover:bg-gray-700 hover:text-gray-200">2. Steel Type</button>
+                    <button onclick="openTab('fairy')" id="btn-fairy" class="tab-btn text-left px-5 py-3 rounded-lg font-semibold transition-all duration-200 bg-gray-800 text-gray-400 hover:bg-gray-700 hover:text-gray-200">3. Fairy Type</button>
+                    <button onclick="openTab('pickup')" id="btn-pickup" class="tab-btn text-left px-5 py-3 rounded-lg font-semibold transition-all duration-200 bg-gray-800 text-gray-400 hover:bg-gray-700 hover:text-gray-200">4. Pickup User</button>
+                    <button onclick="openTab('boss')" id="btn-boss" class="tab-btn text-left px-5 py-3 rounded-lg font-semibold transition-all duration-200 bg-gray-800 text-gray-400 hover:bg-gray-700 hover:text-gray-200">5. Boss Killer</button>
+                    <button onclick="openTab('utility')" id="btn-utility" class="tab-btn text-left px-5 py-3 rounded-lg font-semibold transition-all duration-200 bg-gray-800 text-gray-400 hover:bg-gray-700 hover:text-gray-200">6. Utility / Support</button>
+                </div>
+
+                <!-- Tab Content Area -->
+                <div class="lg:w-3/4 bg-gray-800 rounded-xl border border-gray-700 p-6 lg:p-8 shadow-lg min-h-[500px]">
+                    
+                    <!-- Tab: Main Sweeper -->
+                    <div id="sweeper" class="tab-content animate-fade-in">
+                        <h3 class="text-2xl font-bold text-white mb-2 border-b border-gray-700 pb-2">O Carry Principal</h3>
+                        <p class="text-gray-400 mb-6 text-sm">Alta velocidade e dano elevado. Responsável por limpar as ondas iniciais e intermediárias sozinho.</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Zacian:</strong> Melhor carry do jogo (Fada/Aço) com ataque massivo.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Rayquaza:</strong> Dano absurdo e acesso à Mega Evolução.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Kyogre:</strong> Habilidade Drizzle + Water Spout dizima ondas.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Skeledirge:</strong> Torch Song aumenta o Ataque Especial a cada uso.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Gyarados:</strong> Acesso a Dragon Dance, Intimidate e evolui cedo (nv 20).</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Excadrill:</strong> Tipagem Terra/Aço, Swords Dance e Earthquake.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Cloyster:</strong> Skill Link + Shell Smash + Icicle Spear destrói chefes.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Garchomp:</strong> Rápido, forte e volumoso. Dragão clássico e seguro.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Mewtwo:</strong> Sp. Atk altíssimo, velocidade e vasto arsenal.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Kartana:</strong> Beast Boost cria efeito "bola de neve" a cada nocaute.</div>
+                        </div>
+                    </div>
+
+                    <!-- Tab: Steel Type -->
+                    <div id="steel" class="tab-content hidden animate-fade-in">
+                        <h3 class="text-2xl font-bold text-white mb-2 border-b border-gray-700 pb-2">O Defensor de Aço</h3>
+                        <p class="text-gray-400 mb-6 text-sm">Crucial para resistir aos ataques do tipo Dragão e Veneno. Serve como pivô defensivo.</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Tinkaton:</strong> Melhor tipagem defensiva (Fada/Aço). Imune a Dragão/Veneno.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Corviknight:</strong> Durabilidade, Roost e imunidade a Terra.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Aegislash:</strong> Stance Change e King's Shield oferecem proteção absurda.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Ferrothorn:</strong> Dano residual com Iron Barbs e Leech Seed.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Metagross:</strong> Tanque ofensivo com resistência e dano.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Scizor:</strong> Technician + Bullet Punch (prioridade). Apenas 1 fraqueza.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Magnezone:</strong> Elétrico/Aço absorve quase tudo no jogo.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Empoleon:</strong> Água/Aço resistente com bom Sp. Atk.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Bronzong:</strong> Levitate anula fraqueza a Terra, tornando-se muralha.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Lucario:</strong> Ofensivo, mas a tipagem garante resistências úteis.</div>
+                        </div>
+                    </div>
+
+                    <!-- Tab: Fairy Type -->
+                    <div id="fairy" class="tab-content hidden animate-fade-in">
+                        <h3 class="text-2xl font-bold text-white mb-2 border-b border-gray-700 pb-2">O Anti-Dragão</h3>
+                        <p class="text-gray-400 mb-6 text-sm">Sua principal função é anular o Rayquaza da Rival e resistir aos ataques do Eternatus.</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Azumarill:</strong> Huge Power dobra o ataque; Play Rough é letal.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Sylveon:</strong> Pixilate converte ataques Normais em Fada com bônus.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Grimmsnarl:</strong> Prankster para usar Reflect/Light Screen com prioridade.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Mimikyu:</strong> Disguise garante um turno grátis (ex: Swords Dance).</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Togekiss:</strong> Serene Grace + Air Slash causa Flinch constante.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Clefable:</strong> Magic Guard a torna imune a dano de clima, veneno e burn.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Gardevoir:</strong> Trace pode copiar habilidades valiosas de chefes.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Flutter Mane:</strong> Extremamente rápida com dano mágico massivo.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Primarina:</strong> Água/Fada com excelentes atributos ofensivos.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Hatterene:</strong> Magic Bounce reflete status de volta ao inimigo.</div>
+                        </div>
+                    </div>
+
+                    <!-- Tab: Pickup User -->
+                    <div id="pickup" class="tab-content hidden animate-fade-in">
+                        <h3 class="text-2xl font-bold text-white mb-2 border-b border-gray-700 pb-2">O Coletor de Itens</h3>
+                        <p class="text-gray-400 mb-6 text-sm">Focado na habilidade passiva Pickup para recolher Berries e itens roubados passivamente.</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Zigzagoon / Linoone:</strong> Mais eficiente e barato; Linoone é rápido.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Meowth / Persian:</strong> Além de Pickup, usa Pay Day para dinheiro extra.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Pumpkaboo / Gourgeist:</strong> Fantasma, absorve golpes Normal/Lutador.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Pachirisu:</strong> Pode usar Nuzzle para paralisação 100% precisa.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Aipom / Ambipom:</strong> Rápido; Fake Out para recuo gratuito.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Bunnelby / Diggersby:</strong> Evolui cedo para Terrestre.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Teddiursa / Ursaring:</strong> Bons atributos ofensivos em emergências.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Munchlax:</strong> Muito resistente, bom para receber golpes no pivô.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Phanpy:</strong> Defesa física sólida, evolução terrestre.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Dedenne:</strong> Elétrico/Fada veloz com utilidade de tipagem.</div>
+                        </div>
+                    </div>
+
+                    <!-- Tab: Boss Killer -->
+                    <div id="boss" class="tab-content hidden animate-fade-in">
+                        <h3 class="text-2xl font-bold text-white mb-2 border-b border-gray-700 pb-2">O Matador de Chefes</h3>
+                        <p class="text-gray-400 mb-6 text-sm">Focado em dano residual e impedir curas para lidar com a onda 200 (Eternatus).</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Garganacl:</strong> O melhor do jogo. Salt Cure drena a vida rapidamente.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Trevenant:</strong> Fantasma/Planta (combina Curse com Leech Seed).</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Venusaur:</strong> Ótimo usuário de Leech Seed e Sleep Powder.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Corviknight (Unnerve):</strong> Impede o chefe de consumir Berries.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Gengar:</strong> Rápido o suficiente para aplicar Curse antes de cair.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Amoonguss:</strong> Spore (100% Sleep) e Clear Smog zera status buffados.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Aerodactyl (Unnerve):</strong> Rápido, bloqueia Berries e resiste a Veneno.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Gourgeist:</strong> Igual ao Trevenant, aplica Curse e Leech Seed.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Houndoom (Unnerve):</strong> Bloqueia Berries e é imune a ataques Psíquicos.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Breloom:</strong> Spore + Leech Seed paralisa o avanço inimigo.</div>
+                        </div>
+                    </div>
+
+                    <!-- Tab: Utility -->
+                    <div id="utility" class="tab-content hidden animate-fade-in">
+                        <h3 class="text-2xl font-bold text-white mb-2 border-b border-gray-700 pb-2">Utility / Support</h3>
+                        <p class="text-gray-400 mb-6 text-sm">Slot flexível. Focado em enfraquecer inimigos, controlar o clima e auxiliar o Carry.</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Incineroar:</strong> Intimidate, Fake Out e Parting Shot (debuff + troca).</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Umbreon:</strong> Extremamente bulk. Spama Snarl para anular Sp. Atk.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Whimsicott:</strong> Prankster para Tailwind, Leech Seed ou Stun Spore prioritários.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Arcanine:</strong> Intimidate, Snarl e Will-O-Wisp (debuff completo físico e especial).</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Gastrodon:</strong> Storm Drain puxa e absorve ataques de Água (útil em duplas).</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Pelipper:</strong> Drizzle invoca chuva grátis para ajudar sweeps de Água.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Torkoal:</strong> Drought invoca sol para melhorar sweeps de Fogo.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Blissey:</strong> Muralha especial absoluta, cura o time com Heal Bell.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Gyarados:</strong> Acesso fácil a Intimidate logo no início do jogo.</div>
+                            <div class="bg-gray-900 p-4 rounded-lg border border-gray-700"><strong class="text-indigo-400">Klefki:</strong> Prankster com escudos duplos e Thunder Wave.</div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-800 border-t border-gray-700 py-8 text-center mt-12">
+        <p class="text-gray-400 text-sm">Gerado por Gem para Igor. Focado em resultados e estratégias sólidas no PokéRogue.</p>
+    </footer>
+
+    <script>
+        function openTab(tabId) {
+            // Hide all tab contents
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(el => {
+                el.classList.add('hidden');
+                el.classList.remove('block');
+            });
+
+            // Reset all buttons styling
+            const buttons = document.querySelectorAll('.tab-btn');
+            buttons.forEach(el => {
+                el.classList.remove('bg-indigo-600', 'text-white', 'shadow-md');
+                el.classList.add('bg-gray-800', 'text-gray-400');
+            });
+
+            // Show current tab content
+            const activeTab = document.getElementById(tabId);
+            activeTab.classList.remove('hidden');
+            activeTab.classList.add('block');
+
+            // Style active button
+            const activeBtn = document.getElementById('btn-' + tabId);
+            activeBtn.classList.remove('bg-gray-800', 'text-gray-400');
+            activeBtn.classList.add('bg-indigo-600', 'text-white', 'shadow-md');
+        }
+    </script>
+</body>
+</html>
